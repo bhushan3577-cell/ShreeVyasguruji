@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shree Vyas Guruji | पुणे</title>
+<meta name="description" content="श्री व्यास गुरुजी पुणे – सर्व प्रकारच्या पूजांचे शास्त्रोक्त आयोजन, कुंडली विश्लेषण आणि जुळवणी सेवा.">
+<meta name="keywords" content="Shree Vyas Guruji, गुरुजी पुणे, कुंडली, पूजा, वास्तुशांती, विवाह, श्राद्ध, पुणे पंडित">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+  --saffron:#ff9933;--deep-orange:#b34700;--cream:#fffdf6;--text-dark:#2b1b00;--dark-bg:#1b1308;--dark-text:#f5deb3;
+}
+body{margin:0;font-family:"Noto Sans Devanagari","Poppins",sans-serif;background:var(--cream);color:var(--text-dark);line-height:1.8;scroll-behavior:smooth;transition:background .4s,color .4s;}
+.dark-mode{background:var(--dark-bg);color:var(--dark-text);}
+.top-chant{background:#fff4d9;text-align:center;font-weight:600;color:var(--deep-orange);padding:8px 0;font-size:18px;border-bottom:1px solid #ffd480;}
+header{background:linear-gradient(135deg,#fff2cc,#ffddb3,#ffc266);text-align:center;padding:35px 15px;box-shadow:0 2px 10px rgba(0,0,0,0.08);position:relative;}
+header img{width:120px;margin-bottom:10px;filter:drop-shadow(0 0 8px #ffb84d);}
+header h1{font-size:36px;color:var(--deep-orange);margin:10px 0 8px;font-weight:700;}
+header p{color:#663300;font-size:17px;margin:0;}
+.language-select{position:absolute;right:20px;top:15px;}
+.language-select select{background:white;border:1px solid #ccc;border-radius:6px;padding:5px 10px;font-size:14px;font-weight:600;}
+.dark-toggle{position:absolute;left:20px;top:15px;cursor:pointer;font-size:20px;color:var(--deep-orange);}
+nav{background:var(--deep-orange);text-align:center;padding:10px 0;}
+nav a{color:white;text-decoration:none;padding:10px 18px;font-weight:600;font-size:15px;transition:background .3s,border-radius .3s;}
+nav a:hover{background:var(--saffron);border-radius:8px;}
+section{max-width:950px;margin:auto;padding:50px 20px;text-align:center;animation:fadeIn 1s ease;}
+h2{color:var(--deep-orange);font-size:26px;margin-bottom:15px;}
+h2::after{content:"";display:block;width:55%;height:3px;background:linear-gradient(90deg,#ffcc80,var(--saffron));margin:8px auto;border-radius:3px;}
+.about,.services,.importance,.kundali,.contact,.gallery,.testimonials,.booking{background:white;border-radius:14px;box-shadow:0 3px 10px rgba(0,0,0,0.05);padding:30px 22px;margin-bottom:40px;font-size:17px;}
+.service-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin-top:25px;}
+.service-item{background:#fffdf6;border-radius:12px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,0.08);transition:transform .3s,box-shadow .3s;}
+.service-item:hover{transform:translateY(-5px);box-shadow:0 5px 14px rgba(0,0,0,0.15);}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;}
+.gallery-grid img{width:100%;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.2);transition:transform .3s;}
+.gallery-grid img:hover{transform:scale(1.05);}
+.fade-in{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease;}
+.fade-in.visible{opacity:1;transform:translateY(0);}
+.dark-mode header{background:linear-gradient(135deg,#3a1d00,#5c2e00);}
+.dark-mode nav{background:#2b1400;}
+.dark-mode .about,.dark-mode .services,.dark-mode .importance,.dark-mode .kundali,.dark-mode .contact,.dark-mode .gallery,.dark-mode .testimonials,.dark-mode .booking{background:#2a1a0c;color:var(--dark-text);}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+</style>
+</head>
+
+<body>
+<div class="top-chant">|| श्री गणेशाय नमः ||</div>
+
+<header>
+  <div class="dark-toggle" id="darkToggle"><i class="fas fa-moon"></i></div>
+  <div class="language-select">
+    <select id="langSelect" onchange="changeLang(this.value)">
+      <option value="mr">मराठी</option>
+      <option value="hi">हिंदी</option>
+      <option value="en">English</option>
+    </select>
+  </div>
+  <img src="https://cdn.pixabay.com/photo/2020/08/20/15/47/lord-ganesha-5503784_1280.png" alt="गणेश प्रतिमा">
+  <h1 id="title"></h1>
+  <p id="subtitle"></p>
+</header>
+
+<nav>
+  <a href="#about" id="nav1"></a>
+  <a href="#services" id="nav2"></a>
+  <a href="#importance" id="nav3"></a>
+  <a href="#kundali" id="nav4"></a>
+  <a href="#gallery" id="nav6">📷</a>
+  <a href="#contact" id="nav5"></a>
+</nav>
+
+<section id="about" class="about fade-in">
+  <h2 id="aboutTitle"></h2>
+  <p id="aboutText"></p>
+</section>
+
+<section id="services" class="services fade-in">
+  <h2 id="serviceTitle"></h2>
+  <div class="service-list" id="serviceList"></div>
+</section>
+
+<section id="importance" class="importance fade-in">
+  <h2 id="importanceTitle"></h2>
+  <div id="importanceText"></div>
+</section>
+
+<section id="kundali" class="kundali fade-in">
+  <h2 id="kundaliTitle"></h2>
+  <p id="kundaliText"></p>
+</section>
+
+<section id="gallery" class="gallery fade-in">
+  <h2>📷 पूजांचे क्षण</h2>
+  <div class="gallery-grid">
+    <img src="https://cdn.pixabay.com/photo/2020/11/04/06/05/diya-5712556_1280.jpg" alt="Pooja 1">
+    <img src="https://cdn.pixabay.com/photo/2021/01/14/07/35/temple-5916602_1280.jpg" alt="Pooja 2">
+    <img src="https://cdn.pixabay.com/photo/2019/09/09/07/39/indian-wedding-4463232_1280.jpg" alt="Pooja 3">
+    <img src="https://cdn.pixabay.com/photo/2020/08/09/05/12/ganesh-5474047_1280.jpg" alt="Pooja 4">
+  </div>
+</section>
+<section id="testimonials" class="testimonials fade-in">
+  <h2>🌟 भक्तांचे अनुभव</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:20px;">
+    <div style="background:#fffdf6;padding:15px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+      <p>🙏 “गुरुजींच्या मार्गदर्शनाने आमचं गृहप्रवेश पूजन अतिशय छान पार पडलं. शांतीचा अनुभव आला.”</p>
+      <strong>- प्रतीक जाधव, पुणे</strong>
+    </div>
+    <div style="background:#fffdf6;padding:15px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+      <p>🕉️ “कुंडली विश्लेषण अत्यंत अचूक आणि तपशीलवार होतं. गुरुजी खूप शांत आणि समजून घेणारे आहेत.”</p>
+      <strong>- स्नेहा कुलकर्णी</strong>
+    </div>
+    <div style="background:#fffdf6;padding:15px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+      <p>🌺 “वास्तुशांती विधी अतिशय शास्त्रोक्त पद्धतीने झाला. वातावरण पवित्र आणि आनंदी होतं.”</p>
+      <strong>- अमित शिंदे</strong>
+    </div>
+  </div>
+</section>
+
+<section id="booking" class="booking fade-in">
+  <h2>📅 पूजा बुकिंग / Enquiry</h2>
+  <form onsubmit="sendBooking(event)">
+    <select required>
+      <option value="">पूजा प्रकार निवडा</option>
+      <option>गृहप्रवेश</option>
+      <option>वास्तुशांती</option>
+      <option>विवाह / व्रतबंध</option>
+      <option>कुंडली विश्लेषण</option>
+      <option>श्राद्ध / पितृकार्य</option>
+    </select>
+    <input type="text" placeholder="तुमचं नाव" required>
+    <input type="date" required>
+    <input type="tel" placeholder="फोन नंबर" required>
+    <textarea rows="3" placeholder="अधिक माहिती (ऐच्छिक)"></textarea>
+    <button type="submit">सबमिट करा</button>
+  </form>
+</section>
+
+<section id="contact" class="contact fade-in">
+  <h2 id="contactTitle"></h2>
+  <div class="contact-details" id="contactText"></div>
+  <div class="map-container">
+    <iframe src="https://www.google.com/maps?q=Dudulgaon%20Dehu%20Alandi%20Road%20Pune&output=embed" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</section>
+
+<footer>
+  <p id="footerQuote"></p>
+  <div class="social-icons">
+    <a href="https://wa.me/919766060216" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+  </div>
+  <p>© 2025 Shree Vyas Guruji | सर्व हक्क सुरक्षित 🙏</p>
+</footer>
+
+<!-- Floating Buttons -->
+<a class="whatsapp-btn" href="https://wa.me/919766060216" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a class="whatsapp-btn" style="right:80px;background:#ff9933" href="tel:9766060216" title="Call"><i class="fas fa-phone"></i></a>
+
+<!-- Background Mantra -->
+<audio id="mantraAudio" loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_05e987ad9a.mp3?filename=om-mantra-10241.mp3" type="audio/mpeg">
+</audio>
+<button id="mantraBtn" style="position:fixed;bottom:90px;left:15px;background:#b34700;color:white;border:none;padding:10px;border-radius:50%;cursor:pointer;">🕉️</button>
+
+<script>
+const data={
+mr:{
+title:"🔱 श्री व्यास गुरुजी 🔱",
+subtitle:"श्रद्धा • शास्त्र • संस्कार – शास्त्रोक्त पूजांचे आयोजन आणि कुंडली विश्लेषण | पुणे",
+nav:["माझ्याबद्दल","सेवा","पूजा महत्व","कुंडली जुळवणी","संपर्क"],
+aboutTitle:"माझ्याबद्दल",
+aboutText:`मी <strong>श्री व्यास गुरुजी</strong>, पुणे येथे वेदाध्ययन, कर्मकांड आणि संस्कार परंपरेत कार्यरत आहे. श्रद्धा, शास्त्र आणि संस्कार या त्रिसूत्रीवर आधारित सर्व पूजांचे आयोजन हेच आमचं ध्येय आहे.`,
+serviceTitle:"सेवा",
+services:["🏠 गृहप्रवेश पूजा","🕉️ वास्तुशांती विधी","💍 विवाह / व्रतबंध","📿 रुद्राभिषेक / नवचंडी","📖 सत्यनारायण कथा","👶 नामकरण / मुंडन","🙏 श्राद्ध / पितृकार्य","⚰️ अंत्येष्टी विधी"],
+importanceTitle:"प्रत्येक पूजेचे महत्व",
+importance:[
+"🏠 गृहप्रवेश : नवीन घरात देवतांना आमंत्रित करून शांती, आनंद व मंगल प्रारंभासाठी.",
+"🕉️ वास्तुशांती : वास्तूमध्ये संतुलन आणि दोष निवारणासाठी.",
+"💍 विवाह : नव्या प्रवासाला शुभत्व आणि बंधन देण्यासाठी.",
+"📿 रुद्राभिषेक : आरोग्य आणि शिवकृपेचा लाभ मिळवण्यासाठी."
+],
+kundaliTitle:"🔯 कुंडली जुळवणी व विश्लेषण",
+kundaliText:"जीवनात योग्य निर्णय, योग्य जोडीदार आणि दिशा मिळवण्यासाठी कुंडली विश्लेषण अत्यावश्यक आहे.",
+contactTitle:"संपर्क",
+contactText:`👤 श्री व्यास गुरुजी <br>🏠 दुधुळगाव, देहू-आळंदी रोड, पुणे <br>📧 <a href="mailto:Bhushan3577@gmail.com">Bhushan3577@gmail.com</a> <br>📞 9766060216 / 8080552442`,
+footerQuote:"“कर्म हेच साधना, आणि भक्ती हीच प्रेरणा.”"
+},
+hi:{
+title:"🔱 श्री व्यास गुरुजी 🔱",
+subtitle:"श्रद्धा • शास्त्र • संस्कार – शास्त्रोक्त पूजाओं का आयोजन और कुंडली विश्लेषण | पुणे",
+nav:["मेरे बारे में","सेवाएँ","पूजा का महत्व","कुंडली मिलान","संपर्क"],
+aboutTitle:"मेरे बारे में",
+aboutText:"मैं श्री व्यास गुरुजी, पुणे में वेद अध्ययन और कर्मकांड परंपरा में कार्यरत हूँ। श्रद्धा, शास्त्र और संस्कार पर आधारित सभी पूजाएँ हमारा उद्देश्य हैं।",
+serviceTitle:"सेवाएँ",
+services:["🏠 गृह प्रवेश","🕉️ वास्तु शांति","💍 विवाह / व्रतबंध","📿 रुद्राभिषेक / नवचंडी","📖 सत्यनारायण कथा","👶 नामकरण / मुंडन","🙏 श्राद्ध / पितृकार्य","⚰️ अंत्येष्टि"],
+importanceTitle:"पूजा का महत्व",
+importance:["🏠 गृह प्रवेश : नए घर में देवताओं को आमंत्रित कर शांति हेतु।","🕉️ वास्तु शांति : घर में संतुलन और सकारात्मक ऊर्जा के लिए।","💍 विवाह : जीवन के नए सफर को शुभ बनाने हेतु।"],
+kundaliTitle:"🔯 कुंडली मिलान व विश्लेषण",
+kundaliText:"जीवन में सही निर्णय व दिशा हेतु कुंडली विश्लेषण आवश्यक है।",
+contactTitle:"संपर्क करें",
+contactText:`👤 श्री व्यास गुरुजी <br>🏠 दुधुलगांव, देहू-आलंदी रोड, पुणे <br>📧 <a href="mailto:Bhushan3577@gmail.com">Bhushan3577@gmail.com</a> <br>📞 9766060216 / 8080552442`,
+footerQuote:"“कर्म ही साधना है, और भक्ति ही प्रेरणा।”"
+},
+en:{
+title:"🔱 Shree Vyas Guruji 🔱",
+subtitle:"Faith • Scriptures • Culture – Authentic Vedic Pooja & Kundali Consultation | Pune",
+nav:["About","Services","Importance","Kundali","Contact"],
+aboutTitle:"About Me",
+aboutText:"I am Shree Vyas Guruji from Pune, performing Vedic rituals and traditional ceremonies with devotion.",
+serviceTitle:"Services",
+services:["🏠 Grihapravesh","🕉️ Vastu Shanti","💍 Marriage / Upanayan","📿 Rudrabhishek","📖 Satyanarayan Katha","👶 Naming","🙏 Shraddha","⚰️ Antyeshti"],
+importanceTitle:"Importance of Each Ritual",
+importance:["🏠 Grihapravesh: Inviting deities for peace and prosperity.","🕉️ Vastu Shanti: For harmony and positive energy.","💍 Marriage: To bless the sacred union."],
+kundaliTitle:"🔯 Kundali Matching & Analysis",
+kundaliText:"Kundali analysis helps align with cosmic balance and find harmony in life.",
+contactTitle:"Contact",
+contactText:`👤 Shree Vyas Guruji <br>🏠 Dudulgaon, Dehu–Alandi Road, Pune <br>📧 <a href="mailto:Bhushan3577@gmail.com">Bhushan3577@gmail.com</a> <br>📞 9766060216 / 8080552442`,
+footerQuote:"“Karma is devotion, and Bhakti is inspiration.”"
+}
+};
+
+function render(lang){
+  const d=data[lang];
+  document.getElementById("title").innerHTML=d.title;
+  document.getElementById("subtitle").innerText=d.subtitle;
+  [nav1,nav2,nav3,nav4,nav5].forEach((el,i)=>el.innerText=d.nav[i]);
+  aboutTitle.innerText=d.aboutTitle;
+  aboutText.innerHTML=d.aboutText;
+  serviceTitle.innerText=d.serviceTitle;
+  serviceList.innerHTML=d.services.map(s=>`<div class='service-item'><p>${s}</p></div>`).join("");
+  importanceTitle.innerText=d.importanceTitle;
+  importanceText.innerHTML=d.importance.map(p=>`<p><strong>${p}</strong></p>`).join("");
+  kundaliTitle.innerText=d.kundaliTitle;
+  kundaliText.innerText=d.kundaliText;
+  contactTitle.innerText=d.contactTitle;
+  contactText.innerHTML=d.contactText;
+  footerQuote.innerText=d.footerQuote;
+}
+function changeLang(v){render(v);}
+render("mr");
+
+// Dark Mode Toggle
+const toggle=document.getElementById("darkToggle");
+toggle.onclick=()=>{document.body.classList.toggle("dark-mode");toggle.innerHTML=document.body.classList.contains("dark-mode")?'<i class="fas fa-sun"></i>':'<i class="fas fa-moon"></i>';};
+
+// Scroll Animation
+window.addEventListener("scroll",()=>{document.querySelectorAll(".fade-in").forEach(el=>{if(el.getBoundingClientRect().top<window.innerHeight-80){el.classList.add("visible");}});});
+
+// Booking Form
+function sendBooking(e){e.preventDefault();alert("🙏 तुमचं बुकिंग नोंदवले गेले आहे. लवकरच संपर्क साधला जाईल.");e.target.reset();}
+
+// Mantra Button
+document.getElementById("mantraBtn").addEventListener("click",()=>{
+  const a=document.getElementById("mantraAudio");
+  if(a.paused){a.play();document.getElementById("mantraBtn").style.background="#25d366";}
+  else{a.pause();document.getElementById("mantraBtn").style.background="#b34700";}
+});
+</script>
+</body>
+</html>
